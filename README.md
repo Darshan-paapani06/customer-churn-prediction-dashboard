@@ -6,12 +6,13 @@
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-red)
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Ready-brightgreen)
 
+
 An end-to-end machine learning project that predicts which telecom or SaaS customers are likely to churn and presents the results through an interactive Streamlit dashboard for business stakeholders.
 
 This project is designed as a recruiter-facing AIML portfolio project. It demonstrates data cleaning, exploratory analysis, model training, recall-focused evaluation, explainability, batch scoring, and dashboard deployment.
 
 ---
-
+<img width="1365" height="642" alt="Screenshot 2026-07-02 102625" src="https://github.com/user-attachments/assets/0d1b297b-d0ff-448b-b22c-e4460573006a" />
 ## 1. Executive Summary
 
 Customer churn is one of the most important business problems for subscription-based companies. Acquiring a new customer is often more expensive than retaining an existing one, so companies need a reliable way to identify customers who are at risk of leaving.
