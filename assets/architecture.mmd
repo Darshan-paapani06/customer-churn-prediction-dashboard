@@ -1,0 +1,11 @@
+flowchart LR
+    A[IBM Telco Churn CSV] --> B[Data Cleaning]
+    B --> C[Feature Engineering]
+    C --> D[Preprocessing Pipeline]
+    D --> E[Model Training]
+    E --> F[XGBoost Churn Model]
+    F --> G[Decision Threshold Optimized for Recall]
+    G --> H[Streamlit Dashboard]
+    H --> I[Single Customer Prediction]
+    H --> J[Batch CSV Scoring]
+    H --> K[Business Retention Recommendation]

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+# Keep folders, ignore generated heavy files by default.
+data/raw/*.csv
+data/processed/*.csv
+models/*.pkl
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.json
+reports/*.png
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

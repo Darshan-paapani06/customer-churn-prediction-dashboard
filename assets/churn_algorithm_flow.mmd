@@ -1,0 +1,15 @@
+flowchart TD
+    A[Customer Data] --> B[Clean TotalCharges and Encode Target]
+    B --> C[Split Train and Test Data]
+    C --> D[Impute Missing Values]
+    D --> E[Scale Numeric Features]
+    E --> F[One-Hot Encode Categorical Features]
+    F --> G[Train Logistic Regression Baseline]
+    F --> H[Train XGBoost Final Model]
+    H --> I[Generate Churn Probability]
+    I --> J{Probability >= Threshold?}
+    J -->|Yes| K[Predict Churn]
+    J -->|No| L[Predict Not Churn]
+    K --> M[High / Medium / Low Risk Label]
+    L --> M
+    M --> N[Retention Action Recommendation]
