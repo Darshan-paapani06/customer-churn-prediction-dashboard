@@ -626,7 +626,7 @@ This project helped me understand how machine learning can move beyond model bui
 
 ## 24. Author
 
-**Abhi Man**  
+**DARSHAN PAAPANI**  
 AIML Engineer | Data Science | Machine Learning | Streamlit Dashboards
 
 ---
